@@ -9,7 +9,7 @@ Team name: roboRATz
 
 - Anna-Marie Oyemiren | Developer 
 - Tolulope Olaniyi | Developer
-- Rica Anne Vicente | Operations Specialists
+- Rica Anne Vicente | Operations Specialist
 
 ## Project Vision
 The Customer Order Portal gives Wide World Importers customers one place to submit orders, find their past orders, and check their delivery status online. It allows customers to confirm that their orders have been received and view delivery updates, saving time and reducing the need to contact customer service.
