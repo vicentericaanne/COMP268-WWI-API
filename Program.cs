@@ -26,6 +26,7 @@ builder.Services.AddDbContext<WideWorldContext>(options =>
 //register the repository in the DI container
 builder.Services.AddScoped<ICustomerRepository, CustomerRepository>();
 builder.Services.AddScoped<IOrdersRepository, OrderRepository>();
+builder.Services.AddScoped<IDeliveryTrackingService, DeliveryTrackingService>();
 builder.Services.AddScoped<ICustomerService, CustomerService>();
 builder.Services.AddScoped<IOrderService, OrderService>();
 
