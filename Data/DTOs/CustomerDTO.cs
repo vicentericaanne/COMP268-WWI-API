@@ -1,18 +1,21 @@
-﻿namespace DemoWebAPI.Data.DTOs
+﻿namespace DemoAPI.Data.DTOs
 {
     public class CustomerDTO
     {
         public int CustomerId { get; set; }
+
         public string CustomerName { get; set; } = null!;
         public string PhoneNumber { get; set; } = null!;
         public string WebsiteUrl { get; set; } = null!;
-        public string DeliveryAddressLine1 { get; set; } = null!;
-        public string? DeliveryAddressLine2 { get; set; }
-        public string PrimaryContact { get; set; } = string.Empty;
-        public string? AlternateContact {  get; set; }
-        public string DeliveryCity { get; set; } = string.Empty;
-        public string DeliveryMethod { get; set; } = string.Empty;
 
-        public ICollection<OrderDTO> Orders { get; set; } = new List<OrderDTO>();
+        public string AddressLine1 { get; set; } = null!;
+
+        public string? AddressLine2 { get; set; }
+
+        public string? PrimaryContact { get; set; }
+        public string? AlternateContact { get; set; }
+        public string? DeliveryCity { get; set; }
+        public string? DeliveryMethod { get; set; }
+
     }
 }

@@ -1,11 +1,16 @@
-﻿using DemoWebAPI.Models;
+﻿using DemoAPI.Models;
 
-namespace DemoWebAPI.Repositories
+namespace DemoAPI.Repositories
 {
     public interface IOrdersRepository
     {
         Task<IEnumerable<Order>> GetAllAsync();
+
         Task<Order?> GetByIdAsync(int id);
+
         Task<IEnumerable<Order>> GetByCustomerAsync(int? customerId);
+
+        Task<Invoice?> GetLatestInvoiceByOrderIdAsync(int orderId);
     }
 }
+

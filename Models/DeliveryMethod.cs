@@ -1,6 +1,6 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace DemoWebAPI.Models
+namespace DemoAPI.Models
 {
     public partial class DeliveryMethod
     {
@@ -14,4 +14,5 @@ namespace DemoWebAPI.Models
         [JsonIgnore]
         public virtual Person LastEditedByNavigation { get; set; } = null!;
     }
+
 }

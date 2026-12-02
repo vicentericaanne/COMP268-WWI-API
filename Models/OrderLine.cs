@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace DemoWebAPI.Models;
+namespace DemoAPI.Models;
 
 public partial class OrderLine
 {

@@ -1,11 +1,14 @@
-﻿using DemoWebAPI.Data.DTOs;
+﻿using DemoAPI.Data.DTOs;
 
-namespace DemoWebAPI.Service
+namespace DemoAPI.Service
 {
     public interface ICustomerService
     {
         Task<IEnumerable<CustomerDTO>> GetAllAsync();
+
         Task<CustomerDTO?> GetByIdAsync(int id);
+
         Task<CustomerDTO> AddAsync(CustomerDTO newCustomer);
+
     }
 }

@@ -1,6 +1,6 @@
-﻿using DemoWebAPI.Models;
+﻿using DemoAPI.Models;
 
-namespace DemoWebAPI.Repositories
+namespace DemoAPI.Repositories
 {
     public interface ICustomerRepository
     {

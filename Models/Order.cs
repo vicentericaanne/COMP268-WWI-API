@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace DemoWebAPI.Models;
+namespace DemoAPI.Models;
 
 public partial class Order
 {

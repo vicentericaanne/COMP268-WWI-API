@@ -1,7 +1,7 @@
-﻿using global::DemoWebAPI.Models;
+﻿using DemoAPI.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace DemoWebAPI.Data
+namespace DemoAPI.Data
 {
     public class AppDbContext : DbContext
     {

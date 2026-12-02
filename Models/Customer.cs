@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace DemoWebAPI.Models;
+namespace DemoAPI.Models;
 
 public partial class Customer
 {
@@ -81,3 +81,4 @@ public partial class Customer
 
     public virtual Person PrimaryContactPerson { get; set; } = null!;
 }
+
