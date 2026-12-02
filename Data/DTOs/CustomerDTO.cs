@@ -9,7 +9,7 @@
         public string DeliveryAddressLine1 { get; set; } = null!;
         public string? DeliveryAddressLine2 { get; set; }
         public string PrimaryContact { get; set; } = string.Empty;
-        public string? AlternateContact {  get; set; }
+        public string? AlternateContact { get; set; }
         public string DeliveryCity { get; set; } = string.Empty;
         public string DeliveryMethod { get; set; } = string.Empty;
 
