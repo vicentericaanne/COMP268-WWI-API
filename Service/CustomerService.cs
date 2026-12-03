@@ -22,15 +22,15 @@ namespace DemoWebAPI.Service
                 CustomerId = c.CustomerId,
                 CustomerName = c.CustomerName,
                 PhoneNumber = c.PhoneNumber,
-                AddressLine1 = c.DeliveryAddressLine1,
-                AddressLine2 = c.DeliveryAddressLine2,
+                DeliveryAddressLine1 = c.DeliveryAddressLine1,
+                DeliveryAddressLine2 = c.DeliveryAddressLine2,
                 WebsiteUrl = c.WebsiteUrl,
-                PrimaryContact = c.PrimaryContactPerson?.FullName,
-                AlternateContact = c.AlternateContactPerson?.FullName,
-                DeliveryCity = c.DeliveryCity?.CityName,
-                DeliveryMethod = c.DeliveryMethod?.DeliveryMethodName
+				PrimaryContact = c.PrimaryContactPerson?.FullName ?? string.Empty,
+				AlternateContact = c.AlternateContactPerson?.FullName,
+				DeliveryCity = c.DeliveryCity?.CityName ?? string.Empty,
+				DeliveryMethod = c.DeliveryMethod?.DeliveryMethodName ?? string.Empty
 
-            }).ToList();
+			}).ToList();
 
             return customerDTOs;
         }
@@ -49,17 +49,14 @@ namespace DemoWebAPI.Service
                 CustomerId = customerEntity.CustomerId,
                 CustomerName = customerEntity.CustomerName,
                 PhoneNumber = customerEntity.PhoneNumber,
-                AddressLine1 = customerEntity.DeliveryAddressLine1,
-                AddressLine2 = customerEntity.DeliveryAddressLine2,
+                DeliveryAddressLine1 = customerEntity.DeliveryAddressLine1,
+                DeliveryAddressLine2 = customerEntity.DeliveryAddressLine2,
                 WebsiteUrl = customerEntity.WebsiteUrl,
-                PrimaryContact = customerEntity.PrimaryContactPerson?.FullName,
-
-                AlternateContact = customerEntity.AlternateContactPerson?.FullName,
-
-                DeliveryCity = customerEntity.DeliveryCity?.CityName,
-
-                DeliveryMethod = customerEntity.DeliveryMethod?.DeliveryMethodName
-            };
+				PrimaryContact = customerEntity.PrimaryContactPerson?.FullName ?? string.Empty,
+				AlternateContact = customerEntity.AlternateContactPerson?.FullName,
+				DeliveryCity = customerEntity.DeliveryCity?.CityName ?? string.Empty,
+				DeliveryMethod = customerEntity.DeliveryMethod?.DeliveryMethodName ?? string.Empty
+			};
 
             return customerDTO;
         }
@@ -70,8 +67,8 @@ namespace DemoWebAPI.Service
             {
                 CustomerName = newCustomer.CustomerName,
                 PhoneNumber = newCustomer.PhoneNumber,
-                DeliveryAddressLine1 = newCustomer.AddressLine1,
-                DeliveryAddressLine2 = newCustomer.AddressLine2,
+                DeliveryAddressLine1 = newCustomer.DeliveryAddressLine1,
+                DeliveryAddressLine2 = newCustomer.DeliveryAddressLine2,
                 WebsiteUrl = newCustomer.WebsiteUrl,
                 PostalCityId = 3,
                 BillToCustomerId = 3,
