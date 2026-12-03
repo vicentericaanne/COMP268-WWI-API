@@ -1,6 +1,6 @@
 ﻿using System.Text.Json.Serialization;
 
-namespace DemoAPI.Data.DTOs
+namespace DemoWebAPI.Data.DTOs
 {
     public class DeliveryEventDTO
     {

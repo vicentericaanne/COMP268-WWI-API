@@ -1,11 +1,11 @@
-﻿using DemoAPI.Data.DTOs;
-using DemoAPI.Models;
-using DemoAPI.Repositories;
-using DemoAPI.Service;
+﻿using DemoWebAPI.Data.DTOs;
+using DemoWebAPI.Models;
+using DemoWebAPI.Repositories;
+using DemoWebAPI.Service;
 using Microsoft.AspNetCore.Mvc;
 using static Microsoft.EntityFrameworkCore.DbLoggerCategory;
 
-namespace DemoAPI.Controllers
+namespace DemoWebAPI.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]

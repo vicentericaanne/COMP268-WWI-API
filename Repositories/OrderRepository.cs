@@ -1,8 +1,8 @@
-﻿using DemoAPI.Data;
-using DemoAPI.Models;
+﻿using DemoWebAPI.Data;
+using DemoWebAPI.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace DemoAPI.Repositories
+namespace DemoWebAPI.Repositories
 {
     public class OrderRepository : IOrdersRepository
     {

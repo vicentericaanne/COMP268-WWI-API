@@ -1,8 +1,8 @@
-﻿using DemoAPI.Data.DTOs;
-using DemoAPI.Models;
-using DemoAPI.Repositories;
+﻿using DemoWebAPI.Data.DTOs;
+using DemoWebAPI.Models;
+using DemoWebAPI.Repositories;
 
-namespace DemoAPI.Service
+namespace DemoWebAPI.Service
 {
     public class CustomerService : ICustomerService
     {

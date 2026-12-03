@@ -1,4 +1,4 @@
-namespace DemoAPI.Models
+namespace DemoWebAPI.Models
 {
     public class WeatherForecast
     {

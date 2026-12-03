@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
-using DemoAPI.Models;
+using DemoWebAPI.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace DemoAPI.Data;
+namespace DemoWebAPI.Data;
 
 public partial class WideWorldContext : DbContext
 {

@@ -1,6 +1,6 @@
-﻿using DemoAPI.Data.DTOs;
+﻿using DemoWebAPI.Data.DTOs;
 
-namespace DemoAPI.Service
+namespace DemoWebAPI.Service
 {
     public interface ICustomerService
     {

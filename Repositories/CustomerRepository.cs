@@ -1,8 +1,8 @@
-﻿using DemoAPI.Models;
-using DemoAPI.Data;
+﻿using DemoWebAPI.Models;
+using DemoWebAPI.Data;
 using Microsoft.EntityFrameworkCore;
 
-namespace DemoAPI.Repositories
+namespace DemoWebAPI.Repositories
 {
     public class CustomerRepository : ICustomerRepository
     {

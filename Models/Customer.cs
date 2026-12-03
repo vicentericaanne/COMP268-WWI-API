@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text.Json.Serialization;
 
-namespace DemoAPI.Models;
+namespace DemoWebAPI.Models;
 
 public partial class Customer
 {

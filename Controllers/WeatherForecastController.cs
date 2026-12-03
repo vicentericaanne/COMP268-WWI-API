@@ -1,6 +1,7 @@
+using DemoWebAPI.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace DemoAPI.Controllers
+namespace DemoWebAPI.Controllers
 {
     [ApiController]
     [Route("[controller]")]

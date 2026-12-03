@@ -1,8 +1,8 @@
-﻿using DemoAPI.Data.DTOs;
-using DemoAPI.Repositories;
+﻿using DemoWebAPI.Data.DTOs;
+using DemoWebAPI.Repositories;
 using System.Text.Json;
 
-namespace DemoAPI.Service
+namespace DemoWebAPI.Service
 {
     public class OrderService : IOrderService
     {
