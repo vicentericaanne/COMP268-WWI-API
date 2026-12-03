@@ -14,6 +14,8 @@
 
         public DateTime? ConfirmedDeliveryTime { get; set; }
 
+        public string CurrentStatus { get; set; } = string.Empty;
+
         public List<DeliveryEventDTO> DeliveryEvents { get; set; }
             = new List<DeliveryEventDTO>();
 

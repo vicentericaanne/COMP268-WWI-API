@@ -73,7 +73,24 @@ namespace DemoWebAPI.Service
                     // Keep the event list empty if the JSON data is invalid
                 }
             }
+            var latestEvent = deliveryEvents
+    .OrderByDescending(e => e.EventTime)
+    .FirstOrDefault();
 
+            string currentStatus;
+
+            if (invoice?.ConfirmedDeliveryTime != null)
+            {
+                currentStatus = "Delivered";
+            }
+            else if (latestEvent != null)
+            {
+                currentStatus = latestEvent.Event;
+            }
+            else
+            {
+                currentStatus = "Processing";
+            }
             // Build and return the tracking information
             return new DeliveryTrackingDTO
             {
@@ -83,6 +100,7 @@ namespace DemoWebAPI.Service
                 OrderDate = order.OrderDate,
                 ExpectedDeliveryDate = order.ExpectedDeliveryDate,
                 ConfirmedDeliveryTime = invoice?.ConfirmedDeliveryTime,
+                CurrentStatus = currentStatus,
                 DeliveryEvents = deliveryEvents,
                 HasDeliveryInformation =
                     deliveryEvents.Count > 0 ||

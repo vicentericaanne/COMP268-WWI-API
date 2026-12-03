@@ -37,6 +37,7 @@ namespace DemoWebAPI.Controllers
                     tracking.CustomerId,
                     tracking.OrderDate,
                     tracking.ExpectedDeliveryDate,
+                    tracking.CurrentStatus,
                     message = "Delivery information is currently unavailable. Check back later for updates."
                 });
             }
