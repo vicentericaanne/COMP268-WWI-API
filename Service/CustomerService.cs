@@ -25,12 +25,12 @@ namespace DemoWebAPI.Service
                 DeliveryAddressLine1 = c.DeliveryAddressLine1,
                 DeliveryAddressLine2 = c.DeliveryAddressLine2,
                 WebsiteUrl = c.WebsiteUrl,
-				PrimaryContact = c.PrimaryContactPerson?.FullName ?? string.Empty,
-				AlternateContact = c.AlternateContactPerson?.FullName,
-				DeliveryCity = c.DeliveryCity?.CityName ?? string.Empty,
-				DeliveryMethod = c.DeliveryMethod?.DeliveryMethodName ?? string.Empty
+                PrimaryContact = c.PrimaryContactPerson?.FullName ?? string.Empty,
+                AlternateContact = c.AlternateContactPerson?.FullName,
+                DeliveryCity = c.DeliveryCity?.CityName ?? string.Empty,
+                DeliveryMethod = c.DeliveryMethod?.DeliveryMethodName ?? string.Empty
 
-			}).ToList();
+            }).ToList();
 
             return customerDTOs;
         }
@@ -52,11 +52,11 @@ namespace DemoWebAPI.Service
                 DeliveryAddressLine1 = customerEntity.DeliveryAddressLine1,
                 DeliveryAddressLine2 = customerEntity.DeliveryAddressLine2,
                 WebsiteUrl = customerEntity.WebsiteUrl,
-				PrimaryContact = customerEntity.PrimaryContactPerson?.FullName ?? string.Empty,
-				AlternateContact = customerEntity.AlternateContactPerson?.FullName,
-				DeliveryCity = customerEntity.DeliveryCity?.CityName ?? string.Empty,
-				DeliveryMethod = customerEntity.DeliveryMethod?.DeliveryMethodName ?? string.Empty
-			};
+                PrimaryContact = customerEntity.PrimaryContactPerson?.FullName ?? string.Empty,
+                AlternateContact = customerEntity.AlternateContactPerson?.FullName,
+                DeliveryCity = customerEntity.DeliveryCity?.CityName ?? string.Empty,
+                DeliveryMethod = customerEntity.DeliveryMethod?.DeliveryMethodName ?? string.Empty
+            };
 
             return customerDTO;
         }
