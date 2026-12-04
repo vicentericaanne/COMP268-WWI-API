@@ -1,7 +1,6 @@
 ﻿
 using DemoWebAPI.Data;
 using DemoWebAPI.Models;
-using WorldWideApi.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace DemoWebAPI.Repositories
