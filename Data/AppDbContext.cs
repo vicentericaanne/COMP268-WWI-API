@@ -1,4 +1,4 @@
-﻿using global::DemoWebAPI.Models;
+﻿using DemoWebAPI.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace DemoWebAPI.Data

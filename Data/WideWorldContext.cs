@@ -2,7 +2,6 @@
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
-using WorldWideApi.Models;
 
 namespace DemoWebAPI.Data;
 
@@ -26,9 +25,9 @@ public partial class WideWorldContext : DbContext
     public virtual DbSet<Order> Orders { get; set; }
 
     public virtual DbSet<OrderLine> OrderLines { get; set; }
+    public virtual DbSet<Invoice> Invoices { get; set; }
 
     public virtual DbSet<Person> People { get; set; }
-    public DbSet<Invoice> Invoices => Set<Invoice>();
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         => optionsBuilder.UseSqlServer("Name=ConnectionStrings:WWIConString");
@@ -287,6 +286,31 @@ public partial class WideWorldContext : DbContext
                 .HasForeignKey(d => d.OrderId)
                 .OnDelete(DeleteBehavior.ClientSetNull)
                 .HasConstraintName("FK_Sales_OrderLines_OrderID_Sales_Orders");
+        });
+
+        modelBuilder.Entity<Invoice>(entity =>
+        {
+            entity.HasKey(e => e.InvoiceId);
+
+            entity.ToTable("Invoices", "Sales");
+
+            entity.Property(e => e.InvoiceId)
+                .HasColumnName("InvoiceID");
+
+            entity.Property(e => e.OrderId)
+                .HasColumnName("OrderID");
+
+            entity.Property(e => e.InvoiceDate)
+                .HasColumnName("InvoiceDate");
+
+            entity.Property(e => e.ReturnedDeliveryData)
+                .HasColumnName("ReturnedDeliveryData");
+
+            entity.Property(e => e.ConfirmedDeliveryTime)
+                .HasColumnName("ConfirmedDeliveryTime");
+
+            entity.Property(e => e.ConfirmedReceivedBy)
+                .HasColumnName("ConfirmedReceivedBy");
         });
 
         modelBuilder.Entity<Person>(entity =>

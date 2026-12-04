@@ -14,4 +14,5 @@ namespace DemoWebAPI.Models
         [JsonIgnore]
         public virtual Person LastEditedByNavigation { get; set; } = null!;
     }
+
 }

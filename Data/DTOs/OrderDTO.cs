@@ -4,7 +4,7 @@
     {
         public int OrderId { get; set; }
         public int CustomerId { get; set; }
-        public int SalespersonPersonId { get; set; }
+        public int SalespersonId { get; set; }
         public DateOnly OrderDate { get; set; }
         public DateOnly ExpectedDeliveryDate { get; set; }
         public string? CustomerPurchaseOrderNumber { get; set; }

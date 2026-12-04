@@ -7,5 +7,7 @@ namespace DemoWebAPI.Service
         Task<IEnumerable<OrderDTO>> GetAllAsync();
         Task<OrderDTO?> GetByIdAsync(int id);
         Task<IEnumerable<OrderDTO>> GetByCustomerAsync(int? customerId);
+        Task<DeliveryTrackingDTO?> GetTrackingByOrderIdAsync(int orderId);
     }
 }
+

@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace WorldWideApi.Models
+namespace DemoWebAPI.Models
 {
     [Table("Invoices", Schema = "Sales")]
     public class Invoice
@@ -19,5 +19,7 @@ namespace WorldWideApi.Models
         public string? ReturnedDeliveryData { get; set; }
 
         public DateTime? ConfirmedDeliveryTime { get; set; }
+
+        public string? ConfirmedReceivedBy { get; set; }
     }
 }

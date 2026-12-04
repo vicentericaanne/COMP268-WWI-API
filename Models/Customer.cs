@@ -81,3 +81,4 @@ public partial class Customer
 
     public virtual Person PrimaryContactPerson { get; set; } = null!;
 }
+

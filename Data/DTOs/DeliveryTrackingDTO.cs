@@ -1,4 +1,4 @@
-﻿namespace DemoWebAPI.Data.DTOs
+namespace DemoWebAPI.Data.DTOs
 {
     public class DeliveryTrackingDTO
     {
@@ -16,9 +16,22 @@
 
         public string CurrentStatus { get; set; } = string.Empty;
 
-        public List<DeliveryEventDTO> DeliveryEvents { get; set; }
-            = new List<DeliveryEventDTO>();
+        public List<DeliveryEventDTO> DeliveryEvents { get; set; } = new();
 
         public bool HasDeliveryInformation { get; set; }
+
+        public string DeliveryStatus { get; set; } = string.Empty;
+
+        public string TrackingMessage { get; set; } = string.Empty;
+
+        public string? TrackingReference { get; set; }
+
+        public DateTime? LastEventTime { get; set; }
+
+        public string? LastEvent { get; set; }
+
+        public string? ConfirmedReceivedBy { get; set; }
+
+        public List<DeliveryEventDTO> Events { get; set; } = new();
     }
 }
