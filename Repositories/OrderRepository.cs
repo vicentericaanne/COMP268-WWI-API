@@ -1,5 +1,7 @@
-﻿using DemoWebAPI.Data;
+﻿
+using DemoWebAPI.Data;
 using DemoWebAPI.Models;
+using WorldWideApi.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace DemoWebAPI.Repositories
@@ -25,7 +27,16 @@ namespace DemoWebAPI.Repositories
         {
             return await _context.Orders
                 .Include(o => o.OrderLines)
+                .Include(o => o.Customer)
                 .FirstOrDefaultAsync(o => o.OrderId == id);
+        }
+
+        // Retrieve invoice and delivery information using Order ID
+        public async Task<Invoice?> GetInvoiceByOrderIdAsync(int orderId)
+        {
+            return await _context.Invoices
+                .AsNoTracking()
+                .FirstOrDefaultAsync(i => i.OrderId == orderId);
         }
 
         public async Task<IEnumerable<Order>> GetByCustomerAsync(int? customerId)

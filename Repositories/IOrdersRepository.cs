@@ -1,4 +1,4 @@
-﻿using DemoWebAPI.Models;
+using DemoWebAPI.Models;
 
 namespace DemoWebAPI.Repositories
 {
@@ -11,6 +11,7 @@ namespace DemoWebAPI.Repositories
         Task<IEnumerable<Order>> GetByCustomerAsync(int? customerId);
 
         Task<Invoice?> GetLatestInvoiceByOrderIdAsync(int orderId);
+
+        Task<Invoice?> GetInvoiceByOrderIdAsync(int orderId);
     }
 }
-
