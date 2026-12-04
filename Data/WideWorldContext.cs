@@ -1,7 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using DemoWebAPI.Models;
+﻿using DemoWebAPI.Models;
 using Microsoft.EntityFrameworkCore;
+using System;
+using System.Collections.Generic;
+using WorldWideApi.Models;
 
 namespace DemoWebAPI.Data;
 
@@ -27,6 +28,7 @@ public partial class WideWorldContext : DbContext
     public virtual DbSet<OrderLine> OrderLines { get; set; }
 
     public virtual DbSet<Person> People { get; set; }
+    public DbSet<Invoice> Invoices => Set<Invoice>();
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         => optionsBuilder.UseSqlServer("Name=ConnectionStrings:WWIConString");
